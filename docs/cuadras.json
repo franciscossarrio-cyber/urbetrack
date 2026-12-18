@@ -17444,5 +17444,148 @@
     "hechas": 98,
     "sin": 22,
     "pct": 81.67
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Mañana",
+    "recorrido": "RECDOM1032F6",
+    "camion": "744",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 199,
+    "hechas": 161,
+    "sin": 38,
+    "pct": 80.9
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Mañana",
+    "recorrido": "RECDOM1034F3",
+    "camion": "702",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 192,
+    "hechas": 165,
+    "sin": 27,
+    "pct": 85.94
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Mañana",
+    "recorrido": "RECDOM1035F3",
+    "camion": "742",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 144,
+    "hechas": 79,
+    "sin": 65,
+    "pct": 54.86
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Mañana",
+    "recorrido": "RECDOM1036F6",
+    "camion": "741",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 204,
+    "hechas": 132,
+    "sin": 72,
+    "pct": 64.71
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Mañana",
+    "recorrido": "RECDOM1037F6",
+    "camion": "742",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 236,
+    "hechas": 0,
+    "sin": 236,
+    "pct": 0.0
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Mañana",
+    "recorrido": "RECDOM1038F6",
+    "camion": "740",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 137,
+    "hechas": 110,
+    "sin": 27,
+    "pct": 80.29
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Mañana",
+    "recorrido": "RECDOM1039F3",
+    "camion": "743",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 150,
+    "hechas": 40,
+    "sin": 110,
+    "pct": 26.67
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Noche",
+    "recorrido": "RECDON2032F6",
+    "camion": "741",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 260,
+    "hechas": 186,
+    "sin": 74,
+    "pct": 71.54
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Noche",
+    "recorrido": "RECDON2033F3",
+    "camion": "701",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 176,
+    "hechas": 128,
+    "sin": 48,
+    "pct": 72.73
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Noche",
+    "recorrido": "RECDON2034F3",
+    "camion": "743, 744, 746",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 183,
+    "hechas": 114,
+    "sin": 69,
+    "pct": 62.3
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Noche",
+    "recorrido": "RECDON2037F6",
+    "camion": "726",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 152,
+    "hechas": 151,
+    "sin": 1,
+    "pct": 99.34
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Noche",
+    "recorrido": "RECDON2039F6",
+    "camion": "744, 746, 743",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 96,
+    "hechas": 95,
+    "sin": 1,
+    "pct": 98.96
+  },
+  {
+    "date": "2026-12-17",
+    "turno": "Noche",
+    "recorrido": "RECDON2040F6",
+    "camion": "744, 743, 746",
+    "supervisor": "Villalva, Veronica Itati",
+    "total": 120,
+    "hechas": 105,
+    "sin": 15,
+    "pct": 87.5
   }
 ]
